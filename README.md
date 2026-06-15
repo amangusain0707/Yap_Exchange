@@ -102,7 +102,7 @@ A modern, feature-rich real-time chat application built with React, Node.js, Soc
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/AyushKumar40/YapExchange---Real-time-messaging-platform.git
+   git clone https://github.com/amangusain0707/YapExchange---Real-time-messaging-platform.git
    cd Real_TimeChatroom
    ```
 
