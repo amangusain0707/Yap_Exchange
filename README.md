@@ -393,11 +393,10 @@ This chat application is feature-complete and production-ready! Some potential f
 
 ⭐ **Star this repository if you found it helpful!**
 
-🔗 **Live Demo**: [Your deployed URL here]
+🔗 **Live Demo**: [https://yapexchange.netlify.app/login]
+📧 **Contact**: [amangusain95@gmail.com]
 
-📧 **Contact**: [Your email here]
 
-🐦 **Follow**: [Your social media here]
 
 # YapExchange---Real-time-messaging-platform
 # YapExchange---A-Modern-Messaging-Platform
